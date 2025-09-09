@@ -10,6 +10,7 @@ object Constants {
     }
 
     object RemoteKeys {
+        const val id_ads = "id_ads"
         const val banner_setting = "banner_setting"
         const val inter_intro = "inter_intro"
         const val inter_home = "inter_home"
