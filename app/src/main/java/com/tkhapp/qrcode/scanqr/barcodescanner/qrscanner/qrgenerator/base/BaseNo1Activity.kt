@@ -203,7 +203,7 @@ abstract class BaseNo1Activity<VB : ViewBinding> : AppCompatActivity() {
         //set secondary list id ads if load double native
         nativeBuilder.setListIdAdSecondary(AdmobApi.getInstance().getListIDByName(adsKeySecondary))
         //set backup list id ads if need load backup ads when loading ads fail
-        nativeBuilder.setListIdAdBackup(AdmobApi.getInstance().getListIDByName(adsKeyBackup))
+        //nativeBuilder.setListIdAdBackup(AdmobApi.getInstance().getListIDByName(adsKeyBackup))
         nativeManager = NativeManager(this, this, nativeBuilder, adsKeyMain, adsKeySecondary, adsKeyBackup)
         nativeManager?.timeOutCallAds = 12000
         nativeManager?.setIntervalReloadNative(RemoteConfigHelper.getInstance().get_config_long(this, Constants.RemoteKeys.interval_reload_native) * 1000)
